@@ -80,7 +80,7 @@ A short overview for business owners and hiring teams. Use the chapter buttons u
 * 00:37 AI phone assistants: answering on the first ring, qualifying callers and booking them into the calendar.
 * 00:46 The proof: 42+ systems shipped, with no middle managers involved.
 * 00:54 Staying ahead in 2026: real engineering instead of generic AI output.
-* 01:02 Get in touch: redaalaarabi@gmail.com.
+* 01:02 Get in touch: my portfolio or redaalaarabi@gmail.com.
 
 [ HOW IT WAS MADE ]
 * Animated in Remotion and GSAP.
