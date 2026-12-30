@@ -6,7 +6,7 @@ import type { GalleryShot } from "@/types/portfolio";
 
 interface ProjectGalleryProps {
   shots: GalleryShot[];
-  /** Host shown in the panel header, e.g. "foody.whoax.com". */
+  /** Host shown in the panel header, e.g. "redaalaarabi.github.io/foody". */
   source?: string;
 }
 

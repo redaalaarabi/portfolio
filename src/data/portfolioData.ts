@@ -1,3 +1,5 @@
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 import { PortfolioFile, FolderNode } from "@/types/portfolio";
 
 export const PORTFOLIO_FILES: Record<string, PortfolioFile> = {
@@ -7,11 +9,11 @@ export const PORTFOLIO_FILES: Record<string, PortfolioFile> = {
     path: "/README.md",
     icon: "FileCode",
     category: "root",
-    title: "Reda Alaarabi · whoax.com",
+    title: "Reda Alaarabi · redaalaarabi.github.io/portfolio",
     subtitle: "I build websites, online stores and AI phone assistants for businesses. Seven years in, and you deal with me directly.",
     lastUpdated: "2026-10-15",
     tags: ["WebDev", "Cloud", "eCommerce", "VoiceAgents", "SEO", "Ads", "APIs"],
-    content: `# Reda Alaarabi · whoax.com
+    content: `# Reda Alaarabi · redaalaarabi.github.io/portfolio
 I'm Reda. I build websites, web apps, online stores and AI phone assistants for businesses that judge a website by the customers it brings in. In seven years I've shipped work for restaurants, medical and dental clinics, law firms, real estate agencies, a flight booking company, clothing brands, software startups and busy online shops.
 
 [ WHY WORK WITH ME ]
@@ -48,9 +50,9 @@ Use the file list on the left. The about folder covers how I work, capabilities 
       timeline: "2018 to today",
       impact: "7+ years · Ten industries · Phone replies in under 0.6\u00a0s",
       stack: ["Next.js", "TypeScript", "Shopify Plus", "WooCommerce", "AWS", "Twilio", "PostgreSQL"],
-      liveUrl: "https://whoax.com",
+      liveUrl: "https://redaalaarabi.github.io/portfolio",
       videoPreview: {
-        src: "/portfolio-intro.mp4",
+        src: `${BASE_PATH}/portfolio-intro.mp4`,
         title: "Meet Reda in 70 Seconds",
         durationSec: 70,
       },
@@ -63,11 +65,11 @@ Use the file list on the left. The about folder covers how I work, capabilities 
     path: "/INTRO_VIDEO.mp4",
     icon: "Video",
     category: "root",
-    title: "Intro Video · whoax.com",
+    title: "Intro Video · redaalaarabi.github.io/portfolio",
     subtitle: "Seventy seconds on what I build and why businesses hire me.",
     lastUpdated: "2026-10-15",
     tags: ["Video", "Overview", "EpidemicSound", "GSAP"],
-    content: `# Intro Video · whoax.com
+    content: `# Intro Video · redaalaarabi.github.io/portfolio
 A short overview for business owners and hiring teams. Use the chapter buttons under the player to jump to a section.
 
 [ CHAPTERS ]
@@ -78,7 +80,7 @@ A short overview for business owners and hiring teams. Use the chapter buttons u
 * 00:37 AI phone assistants: answering on the first ring, qualifying callers and booking them into the calendar.
 * 00:46 The proof: 42+ systems shipped, with no middle managers involved.
 * 00:54 Staying ahead in 2026: real engineering instead of generic AI output.
-* 01:02 Get in touch: reda@whoax.com.
+* 01:02 Get in touch: my portfolio or redaalaarabi@gmail.com.
 
 [ HOW IT WAS MADE ]
 * Animated in Remotion and GSAP.
@@ -91,11 +93,11 @@ A short overview for business owners and hiring teams. Use the chapter buttons u
       impact: "42+ systems shipped · No agency overhead · You work with me directly",
       stack: ["Remotion", "GSAP", "Epidemic Sound", "TypeScript"],
       videoPreview: {
-        src: "/portfolio-intro.mp4",
+        src: `${BASE_PATH}/portfolio-intro.mp4`,
         title: "Meet Reda in 70 Seconds",
         durationSec: 70,
       },
-      liveUrl: "https://whoax.com",
+      liveUrl: "https://redaalaarabi.github.io/portfolio",
     },
   },
 
@@ -500,19 +502,19 @@ Foody is a restaurant website and staff admin built for that owner. The public s
 The 79-second film above is pitched at restaurant owners. It follows one owner from a half-empty Friday to a full room: the search, the PDF menu and the commission receipt, then the live site and the admin doing the work. I built it frame by frame in Remotion, with voiceover, music and about 50 sound effects from Epidemic Sound, mixed to the standard loudness for web video. The product footage comes from the live site; the delivery receipt is illustrative.
 
 [ LINKS ]
-* Live site: [foody.whoax.com](https://foody.whoax.com)`,
+* Live site: [redaalaarabi.github.io/foody](https://redaalaarabi.github.io/foody/)`,
     meta: {
       client: "Product build for independent restaurants",
       timeline: "Live · 79-second showcase film",
       impact: "Direct menu, no delivery-app commission · Staff edits go live immediately · English and French",
       stack: ["React", "Vite", "Tailwind CSS", "Remotion", "Epidemic Sound"],
-      liveUrl: "https://foody.whoax.com",
+      liveUrl: "https://redaalaarabi.github.io/foody/",
       videoPreview: {
-        src: "/projects/foody/foody-showcase.mp4",
+        src: `${BASE_PATH}/projects/foody/foody-showcase.mp4`,
         title: "Fill More Tables · Foody in 79 Seconds",
         durationSec: 79,
         fileName: "FOODY_SHOWCASE.mp4",
-        poster: "/projects/foody/poster.jpg",
+        poster: `${BASE_PATH}/projects/foody/poster.jpg`,
         note: "A 79-second film for restaurant owners · Click to play with sound",
         scanlines: false,
         chapters: [
@@ -528,8 +530,8 @@ The 79-second film above is pitched at restaurant owners. It follows one owner f
       },
       gallery: [
         {
-          src: "/projects/foody/home-1920.webp",
-          srcSmall: "/projects/foody/home-960.webp",
+          src: `${BASE_PATH}/projects/foody/home-1920.webp`,
+          srcSmall: `${BASE_PATH}/projects/foody/home-960.webp`,
           width: 1920,
           height: 1080,
           label: "home",
@@ -537,8 +539,8 @@ The 79-second film above is pitched at restaurant owners. It follows one owner f
           caption: "Open-now status, address and phone sit in the first screen, under the signature dish and its price.",
         },
         {
-          src: "/projects/foody/menu-1920.webp",
-          srcSmall: "/projects/foody/menu-960.webp",
+          src: `${BASE_PATH}/projects/foody/menu-1920.webp`,
+          srcSmall: `${BASE_PATH}/projects/foody/menu-960.webp`,
           width: 1920,
           height: 1080,
           label: "menu",
@@ -546,8 +548,8 @@ The 79-second film above is pitched at restaurant owners. It follows one owner f
           caption: "Search by dish or ingredient, then filter by category, Chef's picks or plant-based.",
         },
         {
-          src: "/projects/foody/sold-out-1920.webp",
-          srcSmall: "/projects/foody/sold-out-960.webp",
+          src: `${BASE_PATH}/projects/foody/sold-out-1920.webp`,
+          srcSmall: `${BASE_PATH}/projects/foody/sold-out-960.webp`,
           width: 1920,
           height: 1080,
           label: "availability",
@@ -555,8 +557,8 @@ The 79-second film above is pitched at restaurant owners. It follows one owner f
           caption: "Switch a dish off in the admin and the menu shows Sold out on the next load.",
         },
         {
-          src: "/projects/foody/admin-menu-1920.webp",
-          srcSmall: "/projects/foody/admin-menu-960.webp",
+          src: `${BASE_PATH}/projects/foody/admin-menu-1920.webp`,
+          srcSmall: `${BASE_PATH}/projects/foody/admin-menu-960.webp`,
           width: 1920,
           height: 1080,
           label: "admin",
@@ -564,8 +566,8 @@ The 79-second film above is pitched at restaurant owners. It follows one owner f
           caption: "Staff admin: every dish with its price, category, and availability and featured switches.",
         },
         {
-          src: "/projects/foody/contact-1920.webp",
-          srcSmall: "/projects/foody/contact-960.webp",
+          src: `${BASE_PATH}/projects/foody/contact-1920.webp`,
+          srcSmall: `${BASE_PATH}/projects/foody/contact-960.webp`,
           width: 1920,
           height: 1080,
           label: "contact",
@@ -615,7 +617,7 @@ Press "call my AI assistant" above and ask about anything on this site. It's bui
       stack: ["Twilio", "Deepgram", "ElevenLabs", "LiveKit WebRTC", "Node.js", "REST APIs"],
       audioSample: {
         callerText: "Hi, can you tell me what Reda builds and how to get a quote?",
-        agentText: "He builds websites, online stores and AI phone assistants. For a quote, email reda at whoax dot com.",
+        agentText: "He builds websites, online stores and AI phone assistants. For a quote, email redaalaarabi at gmail dot com.",
         durationSec: 10,
       },
     },
@@ -647,7 +649,7 @@ So I built a free, open-source bot that brings the store's numbers into team cha
 It replaces paid dashboard subscriptions, and the team can check the store from the chat app they already use without everyone needing full admin access.
 
 [ CODE ]
-* GitHub: [github.com/Ai-assistant-KIRA/shopify-discord-agent](https://github.com/Ai-assistant-KIRA/shopify-discord-agent)
+* GitHub: [github.com/redaalaarabi/shopify-discord-agent](https://github.com/redaalaarabi/shopify-discord-agent)
 * License: MIT
 * Built with Node.js, TypeScript, the Shopify Admin GraphQL API and Docker`,
     meta: {
@@ -655,7 +657,7 @@ It replaces paid dashboard subscriptions, and the team can check the store from 
       timeline: "Active and maintained",
       impact: "28 store commands · No subscription fees",
       stack: ["Node.js", "TypeScript", "Shopify GraphQL", "Docker"],
-      liveUrl: "https://github.com/Ai-assistant-KIRA/shopify-discord-agent",
+      liveUrl: "https://github.com/redaalaarabi/shopify-discord-agent",
     },
   },
 
@@ -748,10 +750,10 @@ To try it, switch the background to ASCII with the button in the bottom-right co
 I take fixed-price projects and monthly retainers: websites, web apps, store add-ons, phone assistants and marketing setups.
 
 [ REACH ME ]
-* Email: [reda@whoax.com](mailto:reda@whoax.com)
+* Email: [redaalaarabi@gmail.com](mailto:redaalaarabi@gmail.com)
 * LinkedIn: [linkedin.com/in/reda-alaarabi](https://www.linkedin.com/in/reda-alaarabi/)
-* GitHub: [github.com/Ai-assistant-KIRA](https://github.com/Ai-assistant-KIRA)
-* Website: [whoax.com](https://whoax.com)
+* GitHub: [github.com/redaalaarabi](https://github.com/redaalaarabi)
+* Website: [redaalaarabi.github.io/portfolio](https://redaalaarabi.github.io/portfolio)
 
 [ WAYS TO WORK TOGETHER ]
 * Fixed-price project: a new website, app, plugin, phone assistant or tracking setup, with clear deliverables, milestones and one agreed price.
@@ -759,7 +761,7 @@ I take fixed-price projects and monthly retainers: websites, web apps, store add
 * Review and advice: code reviews, speed fixes and architecture advice for teams that want a second opinion.
 
 [ WHAT TO SEND ]
-Email reda@whoax.com with:
+Email redaalaarabi@gmail.com with:
 1. What you want built, what's broken, or the number you want to move.
 2. Your rough timeline.
 
@@ -767,7 +769,7 @@ You'll get a straight answer by email within 24 hours, without a discovery call 
     meta: {
       timeline: "Available now",
       impact: "Reply within 24 hours · Fixed quotes · Honest advice",
-      liveUrl: "https://whoax.com",
+      liveUrl: "https://redaalaarabi.github.io/portfolio",
     },
   },
 };

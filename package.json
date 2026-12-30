@@ -2,7 +2,7 @@
   "name": "whoax",
   "version": "1.0.0",
   "private": true,
-  "description": "Source for whoax.com, a terminal-inspired portfolio built with Next.js and exported as a static site.",
+  "description": "Source for redaalaarabi.github.io/portfolio, a terminal-inspired portfolio built with Next.js and exported as a static site.",
   "author": "Reda Alaarabi",
   "license": "UNLICENSED",
   "engines": {

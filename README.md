@@ -1,11 +1,11 @@
-# whoax.com
+# Reda Alaarabi · portfolio
 
-[![CI](https://github.com/Ai-assistant-KIRA/whoax/actions/workflows/ci.yml/badge.svg)](https://github.com/Ai-assistant-KIRA/whoax/actions/workflows/ci.yml)
+[![CI](https://github.com/redaalaarabi/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/redaalaarabi/portfolio/actions/workflows/ci.yml)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey.svg)](LICENSE)
 
-**Live site: [whoax.com](https://whoax.com)**
+**Live site: [redaalaarabi.github.io/portfolio](https://redaalaarabi.github.io/portfolio/)**
 
 Source for my personal portfolio. The interface is a terminal file tree: every
 page is a file, and selecting one opens it in an editor view. The site is a
@@ -35,7 +35,7 @@ static export, so it runs on any file host with no server-side runtime.
 | Styling | Tailwind CSS 4 with a custom terminal theme |
 | 3D and motion | React Three Fiber, Three.js, CSS transitions |
 | Content | Typed records rendered by a small in-house Markdown renderer |
-| Deployment | Static export to GitHub Pages, custom domain via CNAME |
+| Deployment | Static export to GitHub Pages |
 | Voice | Deepgram Voice Agent with short-lived tokens from a Cloudflare Worker |
 | CI | ESLint, `tsc --noEmit`, and a production build |
 
@@ -67,8 +67,9 @@ blocks, and links. Navigation order comes from `FILE_SEQUENCE`.
 
 `next.config.ts` sets `output: "export"` and `trailingSlash: true`.
 `npm run build` writes `out/`. GitHub Pages serves that output from the
-`gh-pages` branch, and `public/CNAME` keeps the custom domain on
-`whoax.com`. There is no Node server, no runtime secret, and no cold start.
+`gh-pages` branch under `/portfolio`, so deployment builds set
+`NEXT_PUBLIC_BASE_PATH`. There is no Node server, no runtime secret, and no
+cold start.
 
 ### Voice token broker
 
@@ -112,10 +113,10 @@ npm run build
 
 ## Deployment
 
-1. Run `npm run build`.
+1. Run `NEXT_PUBLIC_BASE_PATH=/portfolio npm run build`.
 2. Publish the contents of `out/` to the `gh-pages` branch.
-3. GitHub Pages serves that branch. `public/CNAME` keeps the domain at
-   `whoax.com`.
+3. GitHub Pages serves that branch at
+   `https://redaalaarabi.github.io/portfolio/`.
 
 `gh-pages` contains generated output only. Edit the source on `master`.
 
@@ -127,7 +128,7 @@ src/components/             Terminal shell, editor view, backgrounds, media
 src/data/portfolioData.ts   All page content
 src/lib/                    Utilities and the voice agent prompt
 src/types/                  Shared types
-public/                     Static assets and CNAME
+public/                     Static assets
 voice-token-worker/         Cloudflare Worker that issues Deepgram tokens
 .github/workflows/          CI
 ```

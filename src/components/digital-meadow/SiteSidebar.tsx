@@ -273,16 +273,16 @@ export default function SiteSidebar({
         {/* Footer Terminal Telemetry & Commands */}
         <div className="p-2.5 border-t border-[#2b3337] bg-[#14191c] space-y-1 text-[11px] font-mono">
           <div className="text-[#6f8788] text-[11px] pb-1 border-b border-[#232a2e] flex items-center justify-between">
-            <span>whoax.com</span>
+            <span>redaalaarabi.github.io/portfolio</span>
             <span className="text-[#cbe3b3]"><span aria-hidden="true">● </span>taking new projects</span>
           </div>
 
           <a
-            href="mailto:reda@whoax.com"
+            href="mailto:redaalaarabi@gmail.com"
             className="flex items-center gap-2 px-2 py-0.5 text-[#96b4aa] hover:text-[#f8f9e8] hover:bg-[#222a2e]"
           >
             <span className="text-[#cbe3b3]">$</span>
-            <span className="truncate">mail reda@whoax.com</span>
+            <span className="truncate">mail redaalaarabi@gmail.com</span>
           </a>
 
           <a
@@ -296,13 +296,13 @@ export default function SiteSidebar({
           </a>
 
           <a
-            href="https://github.com/Ai-assistant-KIRA"
+            href="https://github.com/redaalaarabi"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-2 py-0.5 text-[#96b4aa] hover:text-[#f8f9e8] hover:bg-[#222a2e]"
           >
             <span className="text-[#cbe3b3]">$</span>
-            <span className="truncate">git github/Ai-assistant-KIRA</span>
+            <span className="truncate">git github/redaalaarabi</span>
           </a>
 
           <button
