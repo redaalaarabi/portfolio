@@ -623,6 +623,105 @@ Press "call my AI assistant" above and ask about anything on this site. It's bui
     },
   },
 
+  "project-fleetwire": {
+    id: "project-fleetwire",
+    name: "fleetwire-telemetry.md",
+    path: "/projects/fleetwire-telemetry.md",
+    icon: "Layers",
+    category: "projects",
+    title: "Open Source · Telemetry That Survives Outages",
+    subtitle: "Readings from a fleet of devices arrive exactly once, even when parts of the system fail.",
+    lastUpdated: "2026-12-30",
+    tags: ["OpenSource", "Go", "Kafka", "PostgreSQL", "IoT"],
+    content: `# Open Source: Telemetry That Survives Outages
+
+Devices lose their network, servers restart and databases go down. A monitoring system that drops or double-counts readings during those moments can't be trusted afterwards.
+
+[ WHAT IT DOES ]
+* A small agent on each Ubuntu Core device keeps readings on disk until the server confirms them.
+* Readings travel over MQTT and Kafka into PostgreSQL, with each customer's data kept separate and encrypted.
+* Tests cut the network, kill services and stop the database while readings keep arriving.
+
+[ MEASURED ]
+At 2,000 simulated devices, all nine failure scenarios ended with 0 missing and 0 duplicate readings.
+
+[ CODE ]
+* GitHub: [github.com/redaalaarabi/fleetwire](https://github.com/redaalaarabi/fleetwire)`,
+    meta: {
+      client: "Open source",
+      timeline: "Public on GitHub",
+      impact: "9 failure scenarios · 0 missing · 0 duplicates",
+      stack: ["Go", "MQTT", "Kafka", "PostgreSQL", "Juju"],
+      liveUrl: "https://github.com/redaalaarabi/fleetwire",
+    },
+  },
+  "project-hookforge": {
+    id: "project-hookforge",
+    name: "hookforge-webhooks.md",
+    path: "/projects/hookforge-webhooks.md",
+    icon: "Layers",
+    category: "projects",
+    title: "Open Source · Webhooks You Can Check",
+    subtitle: "The receiving system can tell when an event never arrived, and ask for it again.",
+    lastUpdated: "2026-12-30",
+    tags: ["OpenSource", "Java", "SpringBoot", "Webhooks", "PostgreSQL"],
+    content: `# Open Source: Webhooks You Can Check
+
+Online systems tell each other about orders and payments with webhooks. When one goes missing, the receiving side usually has no way to know.
+
+[ WHAT IT DOES ]
+* Saves each event in the same database transaction as the change that caused it.
+* Numbers the events for each receiver without gaps, so a missing one stands out and can be sent again.
+* Holds back only the order or account that has a problem, while everything else keeps moving.
+* Includes a dashboard for endpoint health, failed deliveries and safe replays.
+
+[ MEASURED ]
+No events were lost across 100 forced shutdowns of the sender. The README also shows where it still slows down under a long-running database transaction.
+
+[ CODE ]
+* GitHub: [github.com/redaalaarabi/hookforge](https://github.com/redaalaarabi/hookforge)
+* License: MIT`,
+    meta: {
+      client: "Open source",
+      timeline: "Public on GitHub",
+      impact: "Missing events are detected · 0 lost in 100 forced shutdowns",
+      stack: ["Java", "Spring Boot", "TypeScript", "Next.js", "PostgreSQL"],
+      liveUrl: "https://github.com/redaalaarabi/hookforge",
+    },
+  },
+  "project-mcp-guard": {
+    id: "project-mcp-guard",
+    name: "mcp-guard.md",
+    path: "/projects/mcp-guard.md",
+    icon: "Layers",
+    category: "projects",
+    title: "Open Source · A Safety Check for AI Agents",
+    subtitle: "An AI assistant has to ask a person before it deletes or overwrites data.",
+    lastUpdated: "2026-12-30",
+    tags: ["OpenSource", "MCP", "AI", "Security", "TypeScript"],
+    content: `# Open Source: A Safety Check for AI Agents
+
+AI assistants can now run commands against a business database. One wrong command can delete customer records.
+
+[ WHAT IT DOES ]
+* Sits between the assistant and the database and reads each command with the database's own parser.
+* Lets safe reads through and asks a person before anything destructive.
+* Ties the approval to that exact command and lets it be used once.
+
+[ LIMITS ]
+It can't see what existing database views or triggers will do, so the assistant should still use an account with limited permissions.
+
+[ CODE ]
+* GitHub: [github.com/redaalaarabi/mcp-guard](https://github.com/redaalaarabi/mcp-guard)
+* License: MIT`,
+    meta: {
+      client: "Open source",
+      timeline: "Public on GitHub",
+      impact: "Approval before destructive actions · Each approval works once",
+      stack: ["TypeScript", "MCP", "Postgres"],
+      liveUrl: "https://github.com/redaalaarabi/mcp-guard",
+    },
+  },
   "project-shopify-discord": {
     id: "project-shopify-discord",
     name: "shopify-discord-agent.md",
@@ -805,6 +904,9 @@ export const NAVIGATION_TREE: FolderNode[] = [
     children: [
       PORTFOLIO_FILES["project-foody"],
       PORTFOLIO_FILES["project-voice"],
+      PORTFOLIO_FILES["project-fleetwire"],
+      PORTFOLIO_FILES["project-hookforge"],
+      PORTFOLIO_FILES["project-mcp-guard"],
       PORTFOLIO_FILES["project-shopify-discord"],
       PORTFOLIO_FILES["project-api-integrations"],
     ],
@@ -833,6 +935,9 @@ export const FILE_SEQUENCE: string[] = [
   "api-and-mcp-integrations",
   "project-foody",
   "project-voice",
+  "project-fleetwire",
+  "project-hookforge",
+  "project-mcp-guard",
   "project-shopify-discord",
   "project-api-integrations",
   "field-canvas-engine",
