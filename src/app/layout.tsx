@@ -37,17 +37,17 @@ const generalSans = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://whoax.com"),
+  metadataBase: new URL("https://redaalaarabi.github.io/portfolio"),
   referrer: "strict-origin-when-cross-origin",
   title: "Reda Alaarabi · Websites, Online Stores & AI Phone Assistants",
   description:
     "I build fast websites, web apps, Shopify and WooCommerce stores, and AI phone assistants for businesses. Seven years of work across ten industries, and you deal with me directly.",
   openGraph: {
-    title: "Reda Alaarabi · whoax.com",
+    title: "Reda Alaarabi · redaalaarabi.github.io/portfolio",
     description:
       "Fast websites, online stores and AI phone assistants for businesses, built and looked after by one engineer.",
-    url: "https://whoax.com",
-    siteName: "Reda Alaarabi · whoax.com",
+    url: "https://redaalaarabi.github.io/portfolio",
+    siteName: "Reda Alaarabi · redaalaarabi.github.io/portfolio",
     type: "website",
   },
   robots: {
