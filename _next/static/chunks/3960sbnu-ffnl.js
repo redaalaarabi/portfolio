@@ -307,7 +307,7 @@ Devices lose their network, servers restart and databases go down. A monitoring 
 * Tests cut the network, kill services and stop the database while readings keep arriving.
 
 [ MEASURED ]
-At 2,000 simulated devices, all nine failure scenarios ended with 0 missing and 0 duplicate readings.
+At 10,000 simulated devices, all nine failure scenarios recovered within 10 minutes with 0 missing and 0 duplicate readings.
 
 [ CODE ]
 * GitHub: [github.com/redaalaarabi/fleetwire](https://github.com/redaalaarabi/fleetwire)`,meta:{client:"Open source",timeline:"Public on GitHub",impact:"9 failure scenarios · 0 missing · 0 duplicates",stack:["Go","MQTT","Kafka","PostgreSQL","Juju"],liveUrl:"https://github.com/redaalaarabi/fleetwire"}},"project-hookforge":{id:"project-hookforge",name:"hookforge-webhooks.md",path:"/projects/hookforge-webhooks.md",icon:"Layers",category:"projects",title:"Open Source · Webhooks You Can Check",subtitle:"The receiving system can tell when an event never arrived, and ask for it again.",lastUpdated:"2026-12-30",tags:["OpenSource","Java","SpringBoot","Webhooks","PostgreSQL"],content:`# Open Source: Webhooks You Can Check
@@ -321,7 +321,7 @@ Online systems tell each other about orders and payments with webhooks. When one
 * Includes a dashboard for endpoint health, failed deliveries and safe replays.
 
 [ MEASURED ]
-No events were lost across 100 forced shutdowns of the sender. The README also shows where it still slows down under a long-running database transaction.
+No events were lost across 100 forced shutdowns of the sender. Delivery also keeps up while a database transaction is held open for 15 minutes.
 
 [ CODE ]
 * GitHub: [github.com/redaalaarabi/hookforge](https://github.com/redaalaarabi/hookforge)

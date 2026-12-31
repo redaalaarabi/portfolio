@@ -7,4 +7,4 @@
 :HL["/portfolio/_next/static/media/GeneralSans_VariableItalic-s.p.2_7bulb0yru3m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/a036da9e181f7bda-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"4svdusjvAqagFEcrJCOkt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dCRjWe4Skdu6U9Mtg-HJi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
