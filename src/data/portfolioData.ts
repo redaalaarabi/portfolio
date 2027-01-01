@@ -729,9 +729,9 @@ It can't see what existing database views or triggers will do, so the assistant 
     icon: "Layers",
     category: "projects",
     title: "Open Source · Shopify Store Bot for Discord",
-    subtitle: "28 store commands inside your team's Discord, free and open source.",
-    lastUpdated: "2026-10-15",
-    tags: ["OpenSource", "Shopify", "Discord", "GraphQL", "Docker"],
+    subtitle: "Ask about your store from your team's Discord. Free and open source.",
+    lastUpdated: "2027-01-01",
+    tags: ["OpenSource", "Shopify", "Discord", "MCP", "Docker"],
     content: `# Open Source: Shopify Store Bot for Discord
 
 Most store owners check their numbers by opening tab after tab. Jumping between stock sheets, order queues and team chat slows down the decisions that can't wait.
@@ -739,23 +739,23 @@ Most store owners check their numbers by opening tab after tab. Jumping between 
 So I built a free, open-source bot that brings the store's numbers into team chat.
 
 [ WHAT IT DOES ]
-* 28 commands for stock levels, order queues, revenue, refund spikes and active discounts.
-* Alerts when an item drops below its reorder point or refunds suddenly jump.
-* Reads live store data through Shopify's GraphQL API, which is faster and avoids the rate limits of the older REST API.
-* Ships as one Docker container, so it starts with a single command on any server.
+* Answers plain-English questions about stock, orders, revenue, discounts and abandoned carts, using 28 store tools.
+* Asks for a typed CONFIRM before refunds, cancellations, price changes and other risky actions.
+* Has a read-only mode, and a mock mode that runs on sample data with no store connected.
+* Starts with Docker Compose.
 
-[ WHY OWNERS USE IT ]
-It replaces paid dashboard subscriptions, and the team can check the store from the chat app they already use without everyone needing full admin access.
+[ WHY IT HELPS ]
+The team can check the store from the chat app they already use, without everyone needing full admin access.
 
 [ CODE ]
 * GitHub: [github.com/redaalaarabi/shopify-discord-agent](https://github.com/redaalaarabi/shopify-discord-agent)
 * License: MIT
-* Built with Node.js, TypeScript, the Shopify Admin GraphQL API and Docker`,
+* Built with Node.js, n8n, Google Gemini, the Shopify Admin GraphQL API and Docker`,
     meta: {
       client: "Open source",
-      timeline: "Active and maintained",
-      impact: "28 store commands · No subscription fees",
-      stack: ["Node.js", "TypeScript", "Shopify GraphQL", "Docker"],
+      timeline: "Public on GitHub",
+      impact: "28 store tools · Confirmation before risky actions",
+      stack: ["Node.js", "n8n", "Shopify GraphQL", "Docker"],
       liveUrl: "https://github.com/redaalaarabi/shopify-discord-agent",
     },
   },
